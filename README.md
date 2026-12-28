@@ -4,7 +4,7 @@ Site de estudo criado com HTML, TailWind CSS e JavaScript.
 
 
 ## Objetivo
-Exercitar layout responsivo, navegação simples e interações com JS (menu, formulário, animações leves).
+Exercitar layout responsivo, navegação simples e interações com JS (menu, animações leves).
 
 ## Tecnologias
 - HTML5
@@ -14,5 +14,5 @@ Exercitar layout responsivo, navegação simples e interações com JS (menu, fo
 ## Features
 - Layout responsivo (mobile / desktop)
 - Navbar com rolagem suave
-- Formulário de contato 
+- Seção de contato com link para o LinkedIn 
 - Seção de projetos/portfolio
